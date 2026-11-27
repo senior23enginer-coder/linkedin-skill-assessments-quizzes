@@ -2265,3 +2265,21 @@ Contributions of any kind welcome!
 [https://www.youtube.com/watch?v=24cZVytc5D4](https://www.youtube.com/watch?v=24cZVytc5D4)
 
 ![gource](gource.gif)
+
+## Ficha del proyecto
+
+Archivo de preguntas y material de estudio para evaluaciones de habilidades de LinkedIn.
+
+### Contenido
+
+- [microsoft-excel](./microsoft-excel), [adobe-photoshop](./adobe-photoshop), [adobe-illustrator](./adobe-illustrator), [sketchup](./sketchup), [package.json](./package.json).
+
+### Uso
+
+Consulta [package.json](./package.json) para comprobar los requisitos de Node.js y los scripts disponibles en esta revisión.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/miguelclaros23/linkedin-skill-assessments-quizzes)
+- [Proyecto del que deriva](https://github.com/Ebazhanov/linkedin-skill-assessments-quizzes)
+- Licencia de origen en [LICENSE](./LICENSE).
